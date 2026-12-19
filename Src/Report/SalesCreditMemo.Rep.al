@@ -77,13 +77,13 @@ report 50008 "Sales - Credit Memo (INT)"
                     column(CustAddr3; CustAddr[3])
                     {
                     }
-                    column(CompanyAddr3; CompanyAddr[3])
+                    column(CompanyAddr3; CompanyAddr[4])
                     {
                     }
                     column(CustAddr4; CustAddr[4])
                     {
                     }
-                    column(CompanyAddr4; CompanyAddr[4])
+                    column(CompanyAddr4; CompanyAddr[5])
                     {
                     }
                     column(CustAddr5; CustAddr[5])
@@ -174,10 +174,10 @@ report 50008 "Sales - Credit Memo (INT)"
                     column(CustAddr8; CustAddr[8])
                     {
                     }
-                    column(CompanyAddr5; CompanyAddr[5])
+                    column(CompanyAddr5; CompanyAddr[6])
                     {
                     }
-                    column(CompanyAddr6; CompanyAddr[6])
+                    column(CompanyAddr6; CompanyAddr[7])
                     {
                     }
                     column(DocDate_SalesInvoiceHdr; Format("Sales Cr.Memo Header"."Document Date", 0, 4))
@@ -1037,6 +1037,24 @@ report 50008 "Sales - Credit Memo (INT)"
     {
     }
 
+    trigger OnPreRendering(var RenderingPayload: JsonObject)
+    begin
+        AddXMLAttachmentforZUGFeRDExport(RenderingPayload);
+    end;
+
+    local procedure AddXMLAttachmentforZUGFeRDExport(var RenderingPayload: JsonObject)
+    var
+        ExportZUGFeRDDocument: Codeunit "Export ZUGFeRD Document";
+    begin
+        if CurrReport.TargetFormat() <> ReportFormat::PDF then
+            exit;
+
+        if not ExportZUGFeRDDocument.IsZUGFeRDPrintProcess() then
+            exit;
+
+        ExportZUGFeRDDocument.CreateAndAddXMLAttachmentToRenderingPayload("Sales Cr.Memo Header", RenderingPayload);
+    end;
+
     trigger OnInitReport()
     begin
         GLSetup.Get;
@@ -1045,25 +1063,6 @@ report 50008 "Sales - Credit Memo (INT)"
         CompanyInfo1.CalcFields(Picture);
         SalesSetup.Get;
         CompanyInfo.VerifyAndSetPaymentInfo;
-        /*
-        CASE SalesSetup."Logo Position on Documents" OF
-          SalesSetup."Logo Position on Documents"::Left:
-            BEGIN
-              CompanyInfo3.GET;
-              CompanyInfo3.CALCFIELDS(Picture);
-            END;
-          SalesSetup."Logo Position on Documents"::Center:
-            BEGIN
-              CompanyInfo1.GET;
-              CompanyInfo1.CALCFIELDS(Picture);
-            END;
-          SalesSetup."Logo Position on Documents"::Right:
-            BEGIN
-              CompanyInfo2.GET;
-              CompanyInfo2.CALCFIELDS(Picture);
-            END;
-        END;
-        */
 
     end;
 

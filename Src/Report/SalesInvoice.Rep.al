@@ -90,13 +90,13 @@ report 50003 "Sales - Invoice (INT)"
                     column(CustAddr3; CustAddr[3])
                     {
                     }
-                    column(CompanyAddr3; CompanyAddr[3])
+                    column(CompanyAddr3; CompanyAddr[4])
                     {
                     }
                     column(CustAddr4; CustAddr[4])
                     {
                     }
-                    column(CompanyAddr4; CompanyAddr[4])
+                    column(CompanyAddr4; CompanyAddr[5])
                     {
                     }
                     column(CustAddr5; CustAddr[5])
@@ -187,10 +187,10 @@ report 50003 "Sales - Invoice (INT)"
                     column(CustAddr8; CustAddr[8])
                     {
                     }
-                    column(CompanyAddr5; CompanyAddr[5])
+                    column(CompanyAddr5; CompanyAddr[6])
                     {
                     }
-                    column(CompanyAddr6; CompanyAddr[6])
+                    column(CompanyAddr6; CompanyAddr[7])
                     {
                     }
                     column(DocDate_SalesInvoiceHdr; Format("Sales Invoice Header"."Document Date", 0, 4))
@@ -265,7 +265,7 @@ report 50003 "Sales - Invoice (INT)"
                     column(Verschiffung; Verschiffung)
                     {
                     }
-                    column(ShipmentDate_InvHeader; "Sales Invoice Header"."Shipment Date")
+                    column(ShipmentDate_InvHeader; FindPostedShipmentReqDeliveryDate)
                     {
                     }
                     dataitem(DimensionLoop1; "Integer")
@@ -590,7 +590,6 @@ report 50003 "Sales - Invoice (INT)"
                                     TempPostedAsmLine.FindSet
                                 else
                                     TempPostedAsmLine.Next;
-
                                 if ItemTranslation.Get(TempPostedAsmLine."No.",
                                      TempPostedAsmLine."Variant Code",
                                      "Sales Invoice Header"."Language Code")
@@ -614,7 +613,6 @@ report 50003 "Sales - Invoice (INT)"
                             PostedShipmentDate := 0D;
                             if Quantity <> 0 then
                                 PostedShipmentDate := FindPostedShipmentDate;
-
                             if (Type = Type::"G/L Account") and (not ShowInternalInfo) then
                                 "No." := '';
 
@@ -821,7 +819,6 @@ report 50003 "Sales - Invoice (INT)"
 
                             SetRange(Number, 1, VATAmountLine.Count);
                             CurrReport.CreateTotals(VALVATBaseLCY, VALVATAmountLCY);
-
                             if GLSetup."LCY Code" = '' then
                                 VALSpecLCYHeader := Text007 + Text008
                             else
@@ -890,7 +887,6 @@ report 50003 "Sales - Invoice (INT)"
                         begin
                             if not DisplayAdditionalFeeNote then
                                 CurrReport.Break;
-
                             if Number = 1 then begin
                                 if not TempLineFeeNoteOnReportHist.FindSet then
                                     CurrReport.Break
@@ -940,7 +936,6 @@ report 50003 "Sales - Invoice (INT)"
                 CurrReport.Language := LanguageMgt.GetLanguageIdOrDefault("Language Code");
                 CurrReport.FormatRegion := LanguageMgt.GetFormatRegionOrDefault("Format Region");
                 FormatAddr.SetLanguageCode("Language Code");
-
                 if RespCenter.Get("Responsibility Center") then begin
                     FormatAddr.RespCenter(CompanyAddr, RespCenter);
                     CompanyInfo."Phone No." := RespCenter."Phone No.";
@@ -950,7 +945,6 @@ report 50003 "Sales - Invoice (INT)"
                 end;
 
                 DimSetEntry1.SetRange("Dimension Set ID", "Dimension Set ID");
-
                 if "Order No." = '' then
                     OrderNoText := ''
                 else
@@ -983,7 +977,6 @@ report 50003 "Sales - Invoice (INT)"
                 FormatAddr.SalesInvBillTo(CustAddr, "Sales Invoice Header");
                 if not Cust.Get("Bill-to Customer No.") then
                     Clear(Cust);
-
                 if "Payment Terms Code" = '' then
                     PaymentTerms.Init
                 else begin
@@ -1016,7 +1009,6 @@ report 50003 "Sales - Invoice (INT)"
                               4, "No.", 0, 0, DATABASE::Customer, "Bill-to Customer No.", "Salesperson Code",
                               "Campaign No.", "Posting Description", '');
                     end;
-
                 if "Container No. (INT)" <> '' then
                     Verschiffung := StrSubstNo('%1 %2', FieldCaption("Container No. (INT)"), "Container No. (INT)");
                 if SeaRoute.GET("Sales Invoice Header"."Shipping (INT)") then begin
@@ -1101,6 +1093,23 @@ report 50003 "Sales - Invoice (INT)"
     labels
     {
     }
+    trigger OnPreRendering(var RenderingPayload: JsonObject)
+    begin
+        AddXMLAttachmentforZUGFeRDExport(RenderingPayload);
+    end;
+
+    local procedure AddXMLAttachmentforZUGFeRDExport(var RenderingPayload: JsonObject)
+    var
+        ExportZUGFeRDDocument: Codeunit "Export ZUGFeRD Document";
+    begin
+        if CurrReport.TargetFormat() <> ReportFormat::PDF then
+            exit;
+
+        if not ExportZUGFeRDDocument.IsZUGFeRDPrintProcess() then
+            exit;
+
+        ExportZUGFeRDDocument.CreateAndAddXMLAttachmentToRenderingPayload("Sales Invoice Header", RenderingPayload);
+    end;
 
     trigger OnInitReport()
     begin
@@ -1110,25 +1119,6 @@ report 50003 "Sales - Invoice (INT)"
         CompanyInfo1.CalcFields(Picture);
         SalesSetup.Get;
         CompanyInfo.VerifyAndSetPaymentInfo;
-        /*
-        CASE SalesSetup."Logo Position on Documents" OF
-          SalesSetup."Logo Position on Documents"::Left:
-            BEGIN
-              CompanyInfo3.GET;
-              CompanyInfo3.CALCFIELDS(Picture);
-            END;
-          SalesSetup."Logo Position on Documents"::Center:
-            BEGIN
-              CompanyInfo1.GET;
-              CompanyInfo1.CALCFIELDS(Picture);
-            END;
-          SalesSetup."Logo Position on Documents"::Right:
-            BEGIN
-              CompanyInfo2.GET;
-              CompanyInfo2.CALCFIELDS(Picture);
-            END;
-        END;
-        */
 
     end;
 
@@ -1283,10 +1273,8 @@ report 50003 "Sales - Invoice (INT)"
         if "Sales Invoice Line"."Shipment No." <> '' then
             if SalesShipmentHeader.Get("Sales Invoice Line"."Shipment No.") then
                 exit(SalesShipmentHeader."Posting Date");
-
         if "Sales Invoice Header"."Order No." = '' then
             exit("Sales Invoice Header"."Posting Date");
-
         case "Sales Invoice Line".Type of
             "Sales Invoice Line".Type::Item:
                 GenerateBufferFromValueEntry("Sales Invoice Line");
@@ -1381,7 +1369,6 @@ report 50003 "Sales - Invoice (INT)"
         SalesShipmentLine.SetRange("No.", SalesInvoiceLine."No.");
         SalesShipmentLine.SetRange("Unit of Measure Code", SalesInvoiceLine."Unit of Measure Code");
         SalesShipmentLine.SetFilter(Quantity, '<>%1', 0);
-
         if SalesShipmentLine.Find('-') then
             repeat
                 if "Sales Invoice Header"."Get Shipment Used" then
@@ -1396,7 +1383,6 @@ report 50003 "Sales - Invoice (INT)"
 
                     TotalQuantity := TotalQuantity - SalesShipmentLine.Quantity;
                     SalesInvoiceLine.Quantity := SalesInvoiceLine.Quantity - Quantity;
-
                     if SalesShipmentHeader.Get(SalesShipmentLine."Document No.") then begin
                         AddBufferEntry(
                           SalesInvoiceLine,
@@ -1474,7 +1460,8 @@ report 50003 "Sales - Invoice (INT)"
         ValueEntry.SetRange("Document Line No.", "Sales Invoice Line"."Line No.");
         ValueEntry.SetRange(Adjustment, false);
         if not ValueEntry.FindSet then
-            exit;;
+            exit;
+        ;
         repeat
             if ItemLedgerEntry.Get(ValueEntry."Item Ledger Entry No.") then begin
                 if ItemLedgerEntry."Document Type" = ItemLedgerEntry."Document Type"::"Sales Shipment" then begin
@@ -1615,6 +1602,31 @@ report 50003 "Sales - Invoice (INT)"
                         else
                             DocumentText += ' ' + ExtendedTextLine.Text;
                     until ExtendedTextLine.Next = 0;
+            end;
+        end;
+    end;
+
+    procedure FindPostedShipmentReqDeliveryDate(): Date
+    var
+        SalesOrderHeadr: Record "Sales Header";
+        SalesShipmentLine: Record "Sales Shipment Line";
+        SalesInvoiceLine: Record "Sales Invoice Line";
+        SalesShipmentHeader: Record "Sales Shipment Header";
+    begin
+        SalesInvoiceLine.SetRange("Document No.", "Sales Invoice Header"."No.");
+        SalesInvoiceLine.SetRange(type, "Sales Invoice Line".Type::Item);
+        SalesInvoiceLine.SetFilter("Order No.", '<>%1', '');
+        IF SalesInvoiceLine.FindSet() then begin
+            IF SalesShipmentHeader.Get(SalesInvoiceLine."Shipment No.") then
+                exit(SalesShipmentHeader."Requested Delivery Date");
+        end;
+        if "Sales Invoice Header"."Order No." <> '' then begin
+            SalesShipmentHeader.SetRange("Order No.", "Sales Invoice Header"."Order No.");
+            if SalesShipmentHeader.Find('-') then begin
+                IF SalesShipmentHeader."Requested Delivery Date" <> 0D then
+                    exit(SalesShipmentHeader."Requested Delivery Date")
+                else
+                    exit(SalesShipmentHeader."Posting Date");
             end;
         end;
     end;

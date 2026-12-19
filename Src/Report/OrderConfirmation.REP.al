@@ -52,13 +52,13 @@ report 50004 "Order Confirmation (INT)"
                     column(CustAddr3; CustAddr[3])
                     {
                     }
-                    column(CompanyAddr3; CompanyAddr[3])
+                    column(CompanyAddr3; CompanyAddr[4])
                     {
                     }
                     column(CustAddr4; CustAddr[4])
                     {
                     }
-                    column(CompanyAddr4; CompanyAddr[4])
+                    column(CompanyAddr4; CompanyAddr[5])
                     {
                     }
                     column(CustAddr5; CustAddr[5])
@@ -140,10 +140,10 @@ report 50004 "Order Confirmation (INT)"
                     column(CustAddr8; CustAddr[8])
                     {
                     }
-                    column(CompanyAddr5; CompanyAddr[5])
+                    column(CompanyAddr5; CompanyAddr[6])
                     {
                     }
-                    column(CompanyAddr6; CompanyAddr[6])
+                    column(CompanyAddr6; CompanyAddr[7])
                     {
                     }
                     column(PricesInclVAT_SalesHeader; "Sales Header"."Prices Including VAT")
