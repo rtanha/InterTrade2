@@ -28,6 +28,21 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Code - Property Caption</note>
         </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 218562819 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Email Nachricht</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Email Body Text - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 2331490143 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Email Receiver</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Email Receiver - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 833760648 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Email Betreff</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Email Title - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Table 2363328873 - Field 2611212239 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>FTP Adresse</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -42,6 +57,11 @@
           <source>FTP User</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field FTP User - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 2564902916 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Artikel Export Dateiname</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Item Export File Name - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 2363328873 - Field 1379867615 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Lagerort 1</source>
@@ -87,6 +107,21 @@
           <source>Report ID</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Report ID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 1090794160 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Send Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Send Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 1090794160 - Property 62802879" size-unit="char" translate="yes" xml:space="preserve">
+          <source> ,FTP,Email</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Send Type - Property OptionCaption</note>
+        </trans-unit>
+        <trans-unit id="Table 2363328873 - Field 1860108212 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Lieferzeilen Export Dateiname</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Table Document Type - Field Ship. Lines File Name - Property Caption</note>
         </trans-unit>
         <trans-unit id="Table 1449749458 - NamedType 2344539320" size-unit="char" translate="yes" xml:space="preserve">
           <source>is only valid for Salesdocuments</source>
@@ -143,6 +178,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Document Management (INT) - NamedType TextWindow001</note>
         </trans-unit>
+        <trans-unit id="Codeunit 3208385642 - Method 173985917 - NamedType 3029267654" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 %2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Document Management (INT) - Method downloadPrintDocReport - NamedType AttachFileName</note>
+        </trans-unit>
         <trans-unit id="Codeunit 3208385642 - Method 1672340052 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
           <source>Not defined</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -158,6 +198,11 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Document Management (INT) - Method NewDocumentText - NamedType Text0002</note>
         </trans-unit>
+        <trans-unit id="Codeunit 3208385642 - Method 1708053385 - NamedType 1128486055" size-unit="char" translate="yes" xml:space="preserve">
+          <source>%1 %2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Document Management (INT) - Method SendFileAsEmailAttach - NamedType MailSubject</note>
+        </trans-unit>
         <trans-unit id="Codeunit 3208385642 - Method 4180845495 - NamedType 1128486055" size-unit="char" translate="yes" xml:space="preserve">
           <source>%1 %2</source>
           <note from="Developer" annotates="general" priority="2"></note>
@@ -172,6 +217,16 @@
           <source>Lieferzeilen,Artikelstammdaten,Druckbeleg als Pdf</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Codeunit Export CSV Datei - Method CsvExport - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1483741350 - Method 1696809686 - NamedType 3120555361" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zahlungserinnerung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Intertrade subscriber (INT) - Method Report Distribution Management_OnAfterGetFullDocumentTypeText - NamedType ReminderReportName</note>
+        </trans-unit>
+        <trans-unit id="Codeunit 1483741350 - Method 1696809686 - NamedType 360760232" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Order Confirmation</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Codeunit Intertrade subscriber (INT) - Method Report Distribution Management_OnAfterGetFullDocumentTypeText - NamedType OrderConfirm</note>
         </trans-unit>
         <trans-unit id="Page 4193058648 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the value of the Code field.</source>
@@ -253,6 +308,91 @@
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Bus. Patner Type List (INT) - Control Description - Property ToolTip</note>
         </trans-unit>
+        <trans-unit id="Page 2983724541 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Datensätze löschen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Method 2351230301 - NamedType 2294662597" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Es wurden %1 Datensätze in der Tabelle "%2" (%3) gefunden.\\Filter: %4\\Möchten Sie diese Datensätze WIRKLICH unwiderruflich löschen?</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Anzahl, %2 = Tabellenname, %3 = Tabellen-ID, %4 = Filter</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Method ExecuteDeletion - NamedType ConfirmMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Method 2351230301 - NamedType 1556380518" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Es wurden %1 Datensätze erfolgreich gelöscht.</source>
+          <note from="Developer" annotates="general" priority="2">%1 = Anzahl</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Method ExecuteDeletion - NamedType SuccessMsg</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Method 2351230301 - NamedType 870886958" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Es wurden keine Datensätze zum Löschen gefunden.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Method ExecuteDeletion - NamedType NothingToDeleteErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Method 2351230301 - NamedType 3528917249" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bitte geben Sie eine gültige Tabellen-ID ein.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Method ExecuteDeletion - NamedType NoTableIDErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Method 2733139216 - NamedType 3528917249" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bitte wählen Sie zuerst eine gültige Tabellen-ID aus.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Method OpenFilterDialog - NamedType NoTableIDErr</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 519476481 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tabellenauswahl</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control Einstellungen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 2862767309 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zeigt den aktuell über den Filter-Button gesetzten Filter an.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control TableFilterView - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 2862767309 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gesetzter Filter</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control TableFilterView - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 291409893 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Geben Sie die Nummer der Tabelle ein (z. B. 18 für Customer, 27 für Item).</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control TableID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 291409893 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tabellen-ID</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control TableID - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 730832363 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zeigt den Namen der gewählten Tabelle an.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control TableName - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Control 730832363 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Tabellenname</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Control TableName - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Action 3327007977 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Zählt die gefilterten Datensätze und fragt vor dem Löschen nach Bestätigung.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Action DeleteRecords - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Action 3327007977 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Datensätze löschen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Action DeleteRecords - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Action 2505227182 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Öffnet den nativen BC-Filterdialog für die gewählte Tabelle.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Action SetFilter - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 2983724541 - Action 2505227182 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Filter setzen</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Delete Table Data Card - Action SetFilter - Property Caption</note>
+        </trans-unit>
         <trans-unit id="Page 3312919862 - Control 3902911238 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
           <source>Specifies the value of the Document Text field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
@@ -262,6 +402,166 @@
           <source>Specifies the value of the Line No. field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">Page Document Text Subform (INT) - Control Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type Card</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 264318664 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Email Body</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Email Body - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 586428704 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the content of the email.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control EmailBody - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 586428704 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Message</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control EmailBody - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 36190024 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Export:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Export - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2331490143 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Email Receiver field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Email Receiver - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 833760648 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Email Betreff field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Email Title - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2611212239 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the FTP Adresse field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control FTP Adresse - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2626835590 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the FTP Kennwort field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control FTP Kennwort - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 849849181 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the FTP User field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control FTP User - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2564902916 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Artikel Export Dateiname field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Item Export File Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 1379867615 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lagerort 1 field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Lagerort 1 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 80098740 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lagerort 1 Export-Wert field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Lagerort 1 Export-Wert - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 3292957466 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lagerort 2 field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Lagerort 2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 827326525 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lagerort 2 Export-Wert field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Lagerort 2 Export-Wert - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2655260849 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lagerort 3 field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Lagerort 3 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2353326758 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lagerort 3 Export-Wert field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Lagerort 3 Export-Wert - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 3481636463 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Pdf Name field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Pdf Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 1090794160 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Send Type field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Send Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 1860108212 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Lieferzeilen Export Dateiname field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Ship. Lines File Name - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 2445482498 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Allgemein</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control General - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 33040887 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Business Partner Type Code field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Business Partner Type Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 3004954119 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Code field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Code - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 3461834954 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Description - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 47657272 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Description 2 field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Description 2 - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 558848526 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Document Usage field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Document Usage - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 1831446304 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Nos. field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Nos. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 894914730 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Page ID field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Page ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 892126159 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Purch. Document Type field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Purch. Document Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 306477363 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Receiver Type field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Receiver Type - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 1272245069 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Report ID field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Report ID - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="Page 1573561579 - Control 3710813537 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Specifies the value of the Sales Document Type field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Page Document Type Card (INT) - Control Sales Document Type - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="Page 2987493148 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Document Type List</source>
@@ -667,6 +967,581 @@
           <source>Show Quantity and Weight</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Auftragsanalyse - Control MitDetail - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Contract</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3285233284" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType AmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2444537708" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType BaseUnitOfMeasureCap</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1889580968" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Kundennr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType BillToCustomerNo_Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2516266930" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Registration No.:</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo_RegistrationNo</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1365031592" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Bankkonto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Bank_Name_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2578157976" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fax No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Fax_No__CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 427601924" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Giro No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Postgirokontonr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Giro_No__CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 536679201" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phone No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Telefonnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Phone_No__CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 91401898" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Reg. No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "USt. IdNr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__VAT_Registration_No__CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4036938315" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1581191345" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control170Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2844838802" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control171Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 145262107" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control202Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1391134648" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control207Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4198303510" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control83Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2332501632" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Betrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractAmountLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1330071771" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For the customer</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Für den Kunden"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractBuyerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2648363799" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Debitorennr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractCustomerNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4286699272" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract date</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Vertragsdatum"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2007133968" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery conditions</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lieferbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDeliveryLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3172036594" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Beschreibung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDescriptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2554976559" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Disc. %</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rabatt %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDiscountLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3668236343" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Artikelnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractItemLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 925151809" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total excl. VAT</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Gesamt ohne MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractNetLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1476264603" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Vertragsnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractNoLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3983393205" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Additional agreements</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zusätzliche Vereinbarungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractNotesLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1200228206" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment terms</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zahlungsbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPaymentLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 74452303" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery period</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lieferzeitraum"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPeriodLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2298719153" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Place / date</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Ort / Datum"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPlaceDateLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2383353537" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prices exclude VAT.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Preise zuzüglich MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPricesExclVATLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4239215703" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prices include VAT.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Preise inklusive MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPricesInclVATLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2178386293" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Menge"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractQuantityLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 935975053" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your reference</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Ihre Referenz"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractReferenceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 941933675" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For the seller</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Für den Verkäufer"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractSellerLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3322642664" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name / signature</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Name / Unterschrift"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractSignatureLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 626182425" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The attached Conditions of Sale and Delivery form part of this contract.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Die beigefügten Verkaufsbedingungen sind Bestandteil dieses Vertrags."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractTermsNoticeLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 907385900" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Contract</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rahmenverkaufsauftrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractTitleLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1973590646" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total incl. VAT</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Gesamt inkl. MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractTotalLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2812766874" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Einheit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractUnitLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3652842565" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit price</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "VK-Preis"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractUnitPriceLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2279481005" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractVATLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 55005286" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fax:</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fax:"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType FaxText</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 553146910" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phone:</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Telefon:"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType FonText</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2937939657" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This blanket sales order has been concluded in accordance with the rules and conditions of the Waren-Verein der Hamburger Börse e.V., whose arbitrators or experts shall be competent for final settlement of all and any dispute arising hereform. Download and see the terms and conditions here: http://www.waren-verein.de</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Diese Rechnung ist zu den Geschäftsbedingungen des Warenvereins der Hamburger  Börse e.V., dessen Schiedsgericht und Sachverständige zur endgültigen Entscheidung aller Streitigkeiten sein sollen, zustande gekommen Bei Bedarf können diese hier heruntergeladen und nachgelesen werden. http://www.waren-verein.de"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType FoodText</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3644104168" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gross Weight Kg</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Brutto Gewicht kg"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType GrossWeightCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1792006209" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Header Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Header_DimensionsCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 843571893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The delivery period end date must not be before its start date.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Das Enddatum des Lieferzeitraums darf nicht vor dem Anfangsdatum liegen."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType InvalidContractPeriodErr</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3849971554" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Line_DimensionsCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3557324208" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Dimensions</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Line_DimensionsCaption_Control174Lbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 765030711" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Net Weight Kg</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Netto Gewicht kg"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType NettWeightCaption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4273291949" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blanket Order No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rahmenauftragsnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Order_No_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4022464961" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page %1 of %2</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Seite %1 von %2"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PageCaptionCap</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4258267806" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Terms</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zahlungsbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PaymentTerms_DescriptionCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 749103349" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prepayment Specification</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Vorauszahlung Spezifikation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Prepayment_SpecificationCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 541889296" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prepayment VAT Amount Specification</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Prepayment_VAT_Amount_SpecificationCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3370379277" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Beschreibung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtInvBuf_DescriptionCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 622210274" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Sachkontonr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtInvBuf__G_L_Account_No__CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3707624963" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtLineAmount_Control166CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 765031504" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prepmt. Payment Terms</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtPaymentTerms_DescriptionCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2684013433" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__Line_Amount__Control196CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3018121692" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Amount__Control194CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2647450700" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Base__Control195CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1667151129" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Base__Control208CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1802903781" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Identifier_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3904488348" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT____Control197CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4227608534" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inv. Discount Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType SalesLine__Inv__Discount_Amount_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2635663937" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Sales_Header___Shipment_Date_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2264591731" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Disc. %</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rabatt %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Sales_Line___Line_Discount___CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3740093710" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery conditions</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lieferbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ShipmentMethod_DescriptionCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 337972869" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ship-to Address</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lief. an Adresse"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Ship_to_AddressCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3126303398" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subtotal</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zw. Summe"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType SubtotalCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Verkäufer"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text000</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total %1</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Total %1"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text001</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total %1 Incl. VAT</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Total %1 inkl. MwSt"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text002</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source> COPY</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Kopie"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text003</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Contract %1</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rahmenverkaufsauftrag %1"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text004</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total %1 Excl. VAT</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Total %1 Exkl. MwSt"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text006</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount Specification in </source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text007</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local Currency</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text008</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3921243024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exchange rate: %1/%2</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text009</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4244542123" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Package</source>
+          <note from="Developer" annotates="general" priority="2">DEU="Packet No."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType TextAllgeier001</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2604914506" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total..........</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType TextSum</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2446068092" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pack. Price</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "VK-Preis PE"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Unit_PriceCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2521330982" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATAmountLCY_Control149CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2096959425" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCYCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1722009837" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Bemessungsrundlage"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCY_Control150CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3142767792" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCY_Control157CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2688669372" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCY_Control160CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 526881563" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Discount Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__Invoice_Discount_Amount__Control74CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1390968288" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inv. Disc. Base Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__Inv__Disc__Base_Amount__Control73CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1747764118" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__Line_Amount__Control72CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2889427824" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Amount__Control107CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1206547837" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3902528656" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Bemessungsrundlage"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base__Control106CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3166671509" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base__Control110CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2081328625" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base__Control114CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 4036425911" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Identifier_CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 225276821" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Identifier__Control152CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 1646491659" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT___CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 2508744712" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT____Control151CaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 232398666" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Discount on VAT</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Skonto auf MwSt"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATDiscountAmountCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - NamedType 3936256794" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount Specification</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VAT_Amount_SpecificationCaptionLbl</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - ReportDataItem 1192395785 - Property 1806354803" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blanket Sales Order</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Verkaufsrahmenauftrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportDataItem Sales Header - Property RequestFilterHeading</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - ReportLabel 2663384385" size-unit="char" translate="yes" xml:space="preserve">
+          <source>€-Account</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "€ Konto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel BankAccount</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - ReportLabel 857707789" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Code</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "BLZ"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel BankCode</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - ReportLabel 2502495145" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Package</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Anzahl Koli"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel QtyOfMeasureCap</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - ReportLabel 4213704633" size-unit="char" translate="yes" xml:space="preserve">
+          <source>US$ Account</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "US$ Konto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel USAccount</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 2653493796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control Optionen - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 3255118903 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Archive Document</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control ArchiveDocument - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 816368762 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log Interaction</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control LogInteraction - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 2578066365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Copies</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control NoOfCopies - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 4225320787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Assembly Components</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control ShowAssemblyComponents - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 316520822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Internal Information</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control ShowInternalInfo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 1607237393 - Control 3001726087 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>With Header</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control WithHeader - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 3770493521 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Debit Note</source>
@@ -1225,14 +2100,17 @@
         </trans-unit>
         <trans-unit id="Report 2743279885 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Order Confirmation</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Auftragsbestätigung"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 3285233284" size-unit="char" translate="yes" xml:space="preserve">
           <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType AmountCaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 2444537708" size-unit="char" translate="yes" xml:space="preserve">
           <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType BaseUnitOfMeasureCap</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 1889580968" size-unit="char" translate="yes" xml:space="preserve">
@@ -1377,6 +2255,7 @@
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 3707624963" size-unit="char" translate="yes" xml:space="preserve">
           <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType PrepmtLineAmount_Control166CaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 765031504" size-unit="char" translate="yes" xml:space="preserve">
@@ -1466,6 +2345,7 @@
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
           <source>Order Confirmation %1</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Auftragsbestätigung"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType Text004</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
@@ -1505,7 +2385,7 @@
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 2521330982" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Amount</source>
-          <note from="Developer" annotates="general" priority="2">DEU = "MwSt.-Betrag"</note>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType VALVATAmountLCY_Control149CaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 2096959425" size-unit="char" translate="yes" xml:space="preserve">
@@ -1545,7 +2425,7 @@
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 2889427824" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Amount</source>
-          <note from="Developer" annotates="general" priority="2">DEU = "MwSt.-Betrag"</note>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType VATAmountLine__VAT_Amount__Control107CaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 1206547837" size-unit="char" translate="yes" xml:space="preserve">
@@ -1570,12 +2450,12 @@
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 4036425911" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Identifier</source>
-          <note from="Developer" annotates="general" priority="2">DEU = "MwSt.-Kennzeichen"</note>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType VATAmountLine__VAT_Identifier_CaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 225276821" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Identifier</source>
-          <note from="Developer" annotates="general" priority="2">DEU = "MwSt.-Kennzeichen"</note>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - NamedType VATAmountLine__VAT_Identifier__Control152CaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 2743279885 - NamedType 1646491659" size-unit="char" translate="yes" xml:space="preserve">
@@ -1659,7 +2539,7 @@
           <note from="Xliff Generator" annotates="general" priority="3">Report Order Confirmation (INT) - Control WithHeader - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 1021263836 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Order</source>
+          <source>Purchase Order</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Purch Order (INT) - Property Caption</note>
         </trans-unit>
@@ -2430,6 +3310,7 @@
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 3285233284" size-unit="char" translate="yes" xml:space="preserve">
           <source>Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Sales - Invoice (INT) - NamedType AmountCaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 688604390" size-unit="char" translate="yes" xml:space="preserve">
@@ -2444,6 +3325,7 @@
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 2444537708" size-unit="char" translate="yes" xml:space="preserve">
           <source>Unit</source>
+          <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Sales - Invoice (INT) - NamedType BaseUnitOfMeasureCap</note>
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 1889580968" size-unit="char" translate="yes" xml:space="preserve">
@@ -2673,7 +3555,7 @@
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 3913295325" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Amount</source>
-          <note from="Developer" annotates="general" priority="2">DEU = "MwSt.-Betrag"</note>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Sales - Invoice (INT) - NamedType VATAmountCaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 1303359398" size-unit="char" translate="yes" xml:space="preserve">
@@ -2693,7 +3575,7 @@
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 2012124496" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Identifier</source>
-          <note from="Developer" annotates="general" priority="2">DEU = "MwSt.-Kennzeichen"</note>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
           <note from="Xliff Generator" annotates="general" priority="3">Report Sales - Invoice (INT) - NamedType VATIdentifierCaptionLbl</note>
         </trans-unit>
         <trans-unit id="Report 3533464018 - NamedType 1306668226" size-unit="char" translate="yes" xml:space="preserve">
@@ -3356,75 +4238,180 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Query Chargen Liste - Property Caption</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 1949007839 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 1949007839 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the Delivery Time From (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control Delivery Time From (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control Delivery Time From (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 181249996 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 181249996 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the Delivery Time To (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control Delivery Time To (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control Delivery Time To (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 4288542089 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 4288542089 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the Place of Shipment Method (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control Place of Shipment Method (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control Place of Shipment Method (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 2335816225 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 2335816225 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the Invoice eMail (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control Invoice eMail (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control Invoice eMail (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 2465604068 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 2465604068 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the T. Specification Code (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control T. Specification Code (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control T. Specification Code (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 4285211538 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 4285211538 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the Transaction Type (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control Transaction Type (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control Transaction Type (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2190259566 - Control 1489565418 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
+        <trans-unit id="PageExtension 2520996653 - Control 1489565418 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 523354100">
           <source>Specifies the value of the Transport Method (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext INT - Control Transport Method (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Customer Card Ext (INT) - Control Transport Method (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1671289211 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1521900543">
+        <trans-unit id="PageExtension 3969312958 - Action 2657018620 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1434786627">
+          <source>Einkauf/Verkauf History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item Card Ext (INT) - Action History (INT) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2169077352 - Action 3084713342 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Export to Excel</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List Ext (INT) - Action ExportItems - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2169077352 - Action 2657018620 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4178721393">
+          <source>Einkauf/Verkauf History</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Item List Ext (INT) - Action History (INT) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 220801351 - Control 3071099248 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1868378552">
+          <source>ohne Warteschlage die Dtei exportieren.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension MXMessage Def. (Int) - Control Export Directly - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 3275681042 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Berichte</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action ReportsINT - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 2983279548 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>A/B Nummer</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action ABNumber - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 1141887744 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Auftragsanalyse</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action Auftragsanalyse - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 1253565017 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Auftragsanalyse Partie</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action AuftragsanalysePartie - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 56574545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Bestandsplanung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action BestandsPlanung - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 4068892525 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Chargen-Liste nach Lagerort</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action ChargenListeNachLagerort - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 3875882594 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Lagerabgrenzung</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action Lagerabgrenzung - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3032651006 - Action 2742172806 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2747922353">
+          <source>Preisliste Intertrade</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Order Processor RC Ext (INT) - Action PreisListe - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3182217784 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4048657685">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Posted Purch. Inv. - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2307073539 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 407220332">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Posted Purch. Invoice INT - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1461471478 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3434938165">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Posted Sales Invlice List INT - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 123802317 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2420212404">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Posted Sales Invoice INT - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 1828599019 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1521900543">
           <source>Specifies the value of the Batch No. (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch Cr. Memo Subform Ext INT - Control Batch No. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch Cr. Memo Subform (INT) - Control Batch No. (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1671289211 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1521900543">
+        <trans-unit id="PageExtension 1828599019 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1521900543">
           <source>Specifies the value of the Country of Origin (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch Cr. Memo Subform Ext INT - Control Country of Origin (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch Cr. Memo Subform (INT) - Control Country of Origin (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1503346605 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 896930563">
+        <trans-unit id="PageExtension 2730303358 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 896930563">
           <source>Specifies the value of the Batch No. (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Inv Subform EXT INT - Control Batch No. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Inv Subform EXT (INT) - Control Batch No. (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1503346605 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 896930563">
+        <trans-unit id="PageExtension 2730303358 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 896930563">
           <source>Specifies the value of the Country of Origin (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Inv Subform EXT INT - Control Country of Origin (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Inv Subform EXT (INT) - Control Country of Origin (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1110440297 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
+        <trans-unit id="PageExtension 1324080350 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4037192291">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Invoice List INT - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2896708904 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 3195034673">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order List (INT) - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3650383359 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
           <source>Specifies the value of the Batch No. (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order SubForm Ext - Control Batch No. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order SubForm Ext (INT) - Control Batch No. (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1110440297 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
+        <trans-unit id="PageExtension 3650383359 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
           <source>Specifies the value of the Country of Origin (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order SubForm Ext - Control Country of Origin (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order SubForm Ext (INT) - Control Country of Origin (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 1110440297 - Control 1362371822 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
+        <trans-unit id="PageExtension 3650383359 - Control 1362371822 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 526152577">
           <source>Specifies the value of the Lot No. (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order SubForm Ext - Control Lot No. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purch. Order SubForm Ext (INT) - Control Lot No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 152692779 - Control 2060510238 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2437096118">
+          <source>Specifies the value of the Place of Shipment Method (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purchase Invoice INT - Control Shipment Method City (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 152692779 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2437096118">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purchase Invoice INT - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 152692779 - Control 912717036 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2437096118">
+          <source>Specifies the value of the Contact Shipping (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purchase Invoice INT - Control Shipping (INT) - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 1837812178 - Control 2060510238 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 387971303">
           <source>Specifies the value of the Place of Shipment Method (INT) field.</source>
@@ -3440,6 +4427,76 @@
           <source>Specifies the value of the Contact Shipping (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Purchase Order Ext (INT) - Control Shipping (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Action 2352671645 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Prints the sales contract with the attached Conditions of Sale and Delivery.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Action PrintSalesContract - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Action 2352671645 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Sales Contract</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Action PrintSalesContract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Control 3401837302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Sales Contract</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control SalesContract - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Control 1024982055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies the agreed delivery place printed next to the delivery conditions.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractDeliveryPlace - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Control 1024982055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Delivery Place</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractDeliveryPlace - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Control 923109491 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies additional agreements to print on this sales contract.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractNotes - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Control 3442155803 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies the first date of the agreed delivery period.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractPeriodFrom - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 4168070272 - Control 2777796496 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies the last date of the agreed delivery period.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractPeriodTo - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3001816214 - Control 2060510238 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4034894651">
+          <source>Specifies the value of the Place of Shipment Method (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Invoice INT - Control Shipment Method City (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3001816214 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4034894651">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Invoice INT - Control Container No. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3001816214 - Control 1949007839 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4034894651">
+          <source>Specifies the value of the Delivery Time From (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Invoice INT - Control Delivery Time From (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3001816214 - Control 181249996 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4034894651">
+          <source>Specifies the value of the Delivery Time To (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Invoice INT - Control Delivery Time To (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 3001816214 - Control 912717036 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4034894651">
+          <source>Specifies the value of the Shipping (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Invoice INT - Control Shipping (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2992509084 - Control 2192925070 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 561208485">
+          <source>Specifies the value of the Container No. (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Invoice List INT - Control Container No. (INT) - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 321166679 - Control 2060510238 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1673401186">
           <source>Specifies the value of the Place of Shipment Method (INT) field.</source>
@@ -3461,25 +4518,40 @@
           <note from="Developer" annotates="general" priority="2">%</note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Ext (INT) - Control Delivery Time To (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 404318199 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
+        <trans-unit id="PageExtension 321166679 - Control 912717036 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 1673401186">
+          <source>Specifies the value of the Shipping (INT) field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Ext (INT) - Control Shipping (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2474025969 - Control 1766375203 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
           <source>Specifies the value of the Batch No. (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Subform Ext - Control Batch No. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Subform Ext (INT) - Control Batch No. (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 404318199 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
+        <trans-unit id="PageExtension 2474025969 - Control 705515833 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
           <source>Specifies the value of the Country of Origin (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Subform Ext - Control Country of Origin (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Subform Ext (INT) - Control Country of Origin (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 404318199 - Control 1362371822 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
+        <trans-unit id="PageExtension 2474025969 - Control 1362371822 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2026081320">
           <source>Specifies the value of the Lot No. field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Subform Ext - Control Lot No. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Order Subform Ext (INT) - Control Lot No. (INT) - Property ToolTip</note>
         </trans-unit>
-        <trans-unit id="PageExtension 2084318041 - Control 2756761660 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4145206282">
+        <trans-unit id="PageExtension 1745502186 - Control 2756761660 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4145206282">
           <source>Specifies the value of the Automatische Partienr. (INT) field.</source>
           <note from="Developer" annotates="general" priority="2">%</note>
-          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Rec. Setup Ext INT - Control Automatische Partienr. (INT) - Property ToolTip</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Rec. Setup Ext (INT) - Control Automatische Partienr. (INT) - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2855253722 - Control 176518433 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 830672895">
+          <source>Specifies the value of the Order Line No. field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Shipment Lines INT - Control Order Line No. - Property ToolTip</note>
+        </trans-unit>
+        <trans-unit id="PageExtension 2855253722 - Control 2202932243 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 830672895">
+          <source>Specifies the value of the Order No. field.</source>
+          <note from="Developer" annotates="general" priority="2">%</note>
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Shipment Lines INT - Control Order No. - Property ToolTip</note>
         </trans-unit>
         <trans-unit id="PageExtension 3526085870 - Control 1527594213 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 4073709604">
           <source>Specifies the value of the Vendor No. field.</source>
@@ -3490,6 +4562,31 @@
           <source>Vendor No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">PageExtension Shipping Agents (INT) - Control Vendor No. - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2423186097 - Field 2268965417 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 3641442087">
+          <source>File Content</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Message Entry - Field File Content - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2327987280 - NamedType 843571893" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 2554161577">
+          <source>The delivery period end date must not be before its start date.</source>
+          <note from="Developer" annotates="general" priority="2">DEU = "Das Enddatum des Lieferzeitraums darf nicht vor dem Anfangsdatum liegen."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - NamedType InvalidContractPeriodErr</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2327987280 - Field 2093731653 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Additional Agreements</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - Field Contract Notes (INT) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2327987280 - Field 2495980477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Delivery Period From</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - Field Contract Period From (INT) - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="TableExtension 2327987280 - Field 2350000914 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Delivery Period To</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - Field Contract Period To (INT) - Property Caption</note>
         </trans-unit>
         <trans-unit id="Enum 3892304106 - EnumValue 1371923692 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source></source>
@@ -3625,6 +4722,16 @@
           <source>Shipping Agent</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Receiver Type (INT) - EnumValue Shipping Agent - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="EnumExtension 2576166990 - EnumValue 538715564 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 71922435">
+          <source>Shipment</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension MessageTypeExt - EnumValue Shipment - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="EnumExtension 1510562767 - EnumValue 1786761595 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Enum 217745049">
+          <source>Lobster</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">EnumExtension Usage - EnumValue Lobster - Property Caption</note>
         </trans-unit>
       </group>
     </body>

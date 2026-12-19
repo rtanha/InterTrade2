@@ -159,25 +159,25 @@ report 50006 "Reminder INT"
                 column(CustAddr6; CustAddr[6])
                 {
                 }
-                column(CompanyAddr6; CompanyAddr[6])
+                column(CompanyAddr6; CompanyAddr[7])
                 {
                 }
                 column(CustAddr5; CustAddr[5])
                 {
                 }
-                column(CompanyAddr5; CompanyAddr[5])
+                column(CompanyAddr5; CompanyAddr[6])
                 {
                 }
                 column(CustAddr4; CustAddr[4])
                 {
                 }
-                column(CompanyAddr4; CompanyAddr[4])
+                column(CompanyAddr4; CompanyAddr[5])
                 {
                 }
                 column(CustAddr3; CustAddr[3])
                 {
                 }
-                column(CompanyAddr3; CompanyAddr[3])
+                column(CompanyAddr3; CompanyAddr[4])
                 {
                 }
                 column(CustAddr2; CustAddr[2])

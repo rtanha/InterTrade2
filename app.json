@@ -2,7 +2,7 @@
   "id": "23bd31ed-2895-45f7-b971-0d3ebf4884be",
   "name": "InterTrade",
   "publisher": "Reza Tanha",
-  "version": "26.0.1.01",
+  "version": "26.0.1.05",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -16,11 +16,23 @@
       "name": "C365 - Message Exchange",
       "publisher": "akquinet NEXT GmbH",
       "version": "20.0.0.0"
-    }
+    },
+    {
+  "id": "fdeb586e-beff-49d8-947d-1e73ce980b34",
+  "name": "E-Document for Germany",
+  "publisher": "Microsoft",
+  "version": "29.0.0.0"
+},
+    {
+  "id": "e1d97edc-c239-46b4-8d84-6368bdf67c8b",
+  "name": "E-Document Core",
+  "publisher": "Microsoft",
+  "version": "29.0.0.0"
+}
   ],
   "screenshots": [],
-  "platform": "1.0.0.0",
-  "application": "26.0.0.0",
+  "platform": "29.0.0.0",
+  "application": "29.0.0.0",
   "target": "Cloud",
   "idRanges": [
     {
@@ -33,6 +45,8 @@
     "allowDownloadingSource": true,
     "includeSourceInSymbolFile": true
   },
-  "runtime": "15.0",
-  "features": []
+  "runtime": "18.0",
+  "features": [
+    "TranslationFile"
+  ]
 }

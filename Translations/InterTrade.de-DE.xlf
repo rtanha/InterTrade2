@@ -4351,6 +4351,641 @@
           <target state="translated">Spediteur</target>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Enum Receiver Type (INT) - EnumValue Shipping Agent - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Contract</source>
+          <target state="translated">Rahmenverkaufsauftrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3285233284" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target state="translated">Betrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType AmountCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2444537708" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <target state="translated">Einheit</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType BaseUnitOfMeasureCap</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1889580968" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target state="translated">Kundennr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Kundennr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType BillToCustomerNo_Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2516266930" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Registration No.:</source>
+          <target state="translated">Steuernr.:</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo_RegistrationNo</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1365031592" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank</source>
+          <target state="translated">Bankkonto</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Bankkonto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Bank_Name_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2578157976" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fax No.</source>
+          <target state="translated">Fax-Nr.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Fax_No__CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 427601924" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Giro No.</source>
+          <target state="translated">Postgirokontonr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Postgirokontonr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Giro_No__CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 536679201" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phone No.</source>
+          <target state="translated">Telefonnr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Telefonnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__Phone_No__CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 91401898" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Reg. No.</source>
+          <target state="translated">USt. IdNr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "USt. IdNr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType CompanyInfo__VAT_Registration_No__CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4036938315" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1581191345" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control170Lbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2844838802" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control171Lbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 145262107" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control202Lbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1391134648" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control207Lbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4198303510" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContinuedCaption_Control83Lbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2332501632" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target state="translated">Betrag</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Betrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractAmountLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1330071771" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For the customer</source>
+          <target state="translated">Für den Kunden</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Für den Kunden"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractBuyerLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2648363799" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Customer No.</source>
+          <target state="translated">Kundennr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Debitorennr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractCustomerNoLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4286699272" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract date</source>
+          <target state="translated">Vertragsdatum</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Vertragsdatum"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDateLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2007133968" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery conditions</source>
+          <target state="translated">Lieferbedingungen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lieferbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDeliveryLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3172036594" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="translated">Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Beschreibung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDescriptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2554976559" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Disc. %</source>
+          <target state="translated">Rabatt %</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rabatt %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractDiscountLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3668236343" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Item No.</source>
+          <target state="translated">Artikelnr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Artikelnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractItemLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 925151809" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total excl. VAT</source>
+          <target state="translated">Gesamt ohne MwSt.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Gesamt ohne MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractNetLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1476264603" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Contract No.</source>
+          <target state="translated">Vertragsnr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Vertragsnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractNoLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3983393205" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Additional agreements</source>
+          <target state="translated">Zusätzliche Vereinbarungen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zusätzliche Vereinbarungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractNotesLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1200228206" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment terms</source>
+          <target state="translated">Zahlungsbedingungen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zahlungsbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPaymentLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 74452303" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery period</source>
+          <target state="translated">Lieferzeitraum</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lieferzeitraum"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPeriodLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2298719153" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Place / date</source>
+          <target state="translated">Ort / Datum</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Ort / Datum"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPlaceDateLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2383353537" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prices exclude VAT.</source>
+          <target state="translated">Preise zuzüglich MwSt.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Preise zuzüglich MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPricesExclVATLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4239215703" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prices include VAT.</source>
+          <target state="translated">Preise inklusive MwSt.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Preise inklusive MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractPricesInclVATLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2178386293" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Quantity</source>
+          <target state="translated">Menge</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Menge"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractQuantityLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 935975053" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Your reference</source>
+          <target state="translated">Ihre Referenz</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Ihre Referenz"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractReferenceLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 941933675" size-unit="char" translate="yes" xml:space="preserve">
+          <source>For the seller</source>
+          <target state="translated">Für den Verkäufer</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Für den Verkäufer"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractSellerLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3322642664" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Name / signature</source>
+          <target state="translated">Name / Unterschrift</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Name / Unterschrift"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractSignatureLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 626182425" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The attached Conditions of Sale and Delivery form part of this contract.</source>
+          <target state="translated">Die beigefügten Verkaufsbedingungen sind Bestandteil dieses Vertrags.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Die beigefügten Verkaufsbedingungen sind Bestandteil dieses Vertrags."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractTermsNoticeLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 907385900" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Contract</source>
+          <target state="translated">Rahmenverkaufsauftrag</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rahmenverkaufsauftrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractTitleLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1973590646" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total incl. VAT</source>
+          <target state="translated">Gesamt inkl. MwSt.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Gesamt inkl. MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractTotalLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2812766874" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit</source>
+          <target state="translated">Einheit</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Einheit"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractUnitLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3652842565" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Unit price</source>
+          <target state="translated">VK-Preis</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "VK-Preis"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractUnitPriceLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2279481005" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT</source>
+          <target state="translated">MwSt.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ContractVATLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 55005286" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Fax:</source>
+          <target state="translated">Fax:</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fax:"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType FaxText</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 553146910" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Phone:</source>
+          <target state="translated">Telefon:</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Telefon:"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType FonText</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2937939657" size-unit="char" translate="yes" xml:space="preserve">
+          <source>This blanket sales order has been concluded in accordance with the rules and conditions of the Waren-Verein der Hamburger Börse e.V., whose arbitrators or experts shall be competent for final settlement of all and any dispute arising hereform. Download and see the terms and conditions here: http://www.waren-verein.de</source>
+          <target state="translated">Diese Rechnung ist zu den Geschäftsbedingungen des Warenvereins der Hamburger  Börse e.V., dessen Schiedsgericht und Sachverständige zur endgültigen Entscheidung aller Streitigkeiten sein sollen, zustande gekommen Bei Bedarf können diese hier heruntergeladen und nachgelesen werden. http://www.waren-verein.de</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Diese Rechnung ist zu den Geschäftsbedingungen des Warenvereins der Hamburger  Börse e.V., dessen Schiedsgericht und Sachverständige zur endgültigen Entscheidung aller Streitigkeiten sein sollen, zustande gekommen Bei Bedarf können diese hier heruntergeladen und nachgelesen werden. http://www.waren-verein.de"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType FoodText</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3644104168" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Gross Weight Kg</source>
+          <target state="translated">Brutto Gewicht kg</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Brutto Gewicht kg"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType GrossWeightCaption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1792006209" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Header Dimensions</source>
+          <target state="translated">Kopfdimensionen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Header_DimensionsCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 843571893" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The delivery period end date must not be before its start date.</source>
+          <target state="translated">Das Enddatum des Lieferzeitraums darf nicht vor dem Anfangsdatum liegen.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Das Enddatum des Lieferzeitraums darf nicht vor dem Anfangsdatum liegen."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType InvalidContractPeriodErr</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3849971554" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Dimensions</source>
+          <target state="translated">Zeilendimensionen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Line_DimensionsCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3557324208" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Dimensions</source>
+          <target state="translated">Zeilendimensionen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Line_DimensionsCaption_Control174Lbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 765030711" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Net Weight Kg</source>
+          <target state="translated">Netto Gewicht kg</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Netto Gewicht kg"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType NettWeightCaption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4273291949" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blanket Order No.</source>
+          <target state="translated">Rahmenauftragsnr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rahmenauftragsnr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Order_No_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4022464961" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Page %1 of %2</source>
+          <target state="translated">Seite %1 von %2</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Seite %1 von %2"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PageCaptionCap</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4258267806" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Terms</source>
+          <target state="translated">Zahlungsbedingungen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zahlungsbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PaymentTerms_DescriptionCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 749103349" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prepayment Specification</source>
+          <target state="translated">Vorauszahlung Spezifikation</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Vorauszahlung Spezifikation"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Prepayment_SpecificationCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 541889296" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prepayment VAT Amount Specification</source>
+          <target state="translated">Vorauszahlung MwSt.-Betrag - Spezifikation</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Prepayment_VAT_Amount_SpecificationCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3370379277" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Description</source>
+          <target state="translated">Beschreibung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Beschreibung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtInvBuf_DescriptionCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 622210274" size-unit="char" translate="yes" xml:space="preserve">
+          <source>G/L Account No.</source>
+          <target state="translated">Sachkontonr.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Sachkontonr."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtInvBuf__G_L_Account_No__CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3707624963" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Amount</source>
+          <target state="translated">Betrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtLineAmount_Control166CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 765031504" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Prepmt. Payment Terms</source>
+          <target state="translated">Vorauszahlung Zahlungsbedingungen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtPaymentTerms_DescriptionCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2684013433" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Amount</source>
+          <target state="translated">Zeilenbetrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__Line_Amount__Control196CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3018121692" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <target state="translated">MwSt. Betrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Amount__Control194CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2647450700" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <target state="translated">MwSt. Bemessungsrundlage</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Base__Control195CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1667151129" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <target state="translated">Gesamt</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Base__Control208CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1802903781" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <target state="translated">MwSt. Kennzeichen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT_Identifier_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3904488348" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <target state="translated">MwSt. %</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType PrepmtVATAmountLine__VAT____Control197CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4227608534" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inv. Discount Amount</source>
+          <target state="translated">Inv. Rabattbetrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType SalesLine__Inv__Discount_Amount_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2635663937" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Shipment Date</source>
+          <target state="translated">Lieferdatum</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Sales_Header___Shipment_Date_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2264591731" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Disc. %</source>
+          <target state="translated">Rabatt %</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rabatt %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Sales_Line___Line_Discount___CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3740093710" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Delivery conditions</source>
+          <target state="translated">Lieferbedingungen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lieferbedingungen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType ShipmentMethod_DescriptionCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 337972869" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Ship-to Address</source>
+          <target state="translated">Lief. an Adresse</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Lief. an Adresse"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Ship_to_AddressCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3126303398" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Subtotal</source>
+          <target state="translated">Zw. Summe</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Zw. Summe"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType SubtotalCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2476940767" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Salesperson</source>
+          <target state="translated">Verkäufer</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Verkäufer"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text000</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3114637384" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total %1</source>
+          <target state="translated">Total %1</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Total %1"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text001</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3752334001" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total %1 Incl. VAT</source>
+          <target state="translated">Total %1 inkl. MwSt</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Total %1 inkl. MwSt"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text002</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 95063322" size-unit="char" translate="yes" xml:space="preserve">
+          <source> COPY</source>
+          <target state="translated">Kopie</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Kopie"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text003</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 732759939" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Sales Contract %1</source>
+          <target state="translated">Rahmenverkaufsauftrag %1</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Rahmenverkaufsauftrag %1"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text004</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2008153173" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total %1 Excl. VAT</source>
+          <target state="translated">Total %1 Exkl. MwSt</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Total %1 Exkl. MwSt"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text006</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2645849790" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount Specification in </source>
+          <target state="translated">MwSt.-Betrag Spezifikation in </target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text007</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3283546407" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Local Currency</source>
+          <target state="translated">Lokale Währung</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text008</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3921243024" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Exchange rate: %1/%2</source>
+          <target state="translated">Wechselkurs: %1/%2</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Text009</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4244542123" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Package</source>
+          <target state="translated">Pack Einheit</target>
+          <note from="Developer" annotates="general" priority="2">DEU="Packet No."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType TextAllgeier001</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2604914506" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total..........</source>
+          <target state="translated">Total..........</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType TextSum</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2446068092" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Pack. Price</source>
+          <target state="translated">VK-Preis PE</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "VK-Preis PE"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType Unit_PriceCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2521330982" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <target state="translated">MwSt. Betrag</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATAmountLCY_Control149CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2096959425" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCYCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1722009837" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <target state="translated">MwSt. Bemessungsrundlage</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Bemessungsrundlage"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCY_Control150CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3142767792" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCY_Control157CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2688669372" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <target state="translated">Total</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VALVATBaseLCY_Control160CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 526881563" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Invoice Discount Amount</source>
+          <target state="translated">Rechnungsrab.-Betrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__Invoice_Discount_Amount__Control74CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1390968288" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Inv. Disc. Base Amount</source>
+          <target state="translated">Rechnungsrab.-Betrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__Inv__Disc__Base_Amount__Control73CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1747764118" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Line Amount</source>
+          <target state="translated">Zeilenbetrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__Line_Amount__Control72CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2889427824" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount</source>
+          <target state="translated">MwSt. Betrag</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Betrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Amount__Control107CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1206547837" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3902528656" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Base</source>
+          <target state="translated">MwSt. Bemessungsrundlage</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Bemessungsrundlage"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base__Control106CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3166671509" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Continued</source>
+          <target state="translated">Fortsetzung</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Fortsetzung"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base__Control110CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2081328625" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Total</source>
+          <target state="translated">Total</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Base__Control114CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 4036425911" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <target state="translated">MwSt. Kennzeichen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Identifier_CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 225276821" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Identifier</source>
+          <target state="translated">MwSt. Kennzeichen</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. Kennzeichen"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT_Identifier__Control152CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 1646491659" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <target state="translated">MwSt. %</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT___CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 2508744712" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT %</source>
+          <target state="translated">MwSt. %</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "MwSt. %"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATAmountLine__VAT____Control151CaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 232398666" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Payment Discount on VAT</source>
+          <target state="translated">Skonto auf MwSt</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Skonto auf MwSt"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VATDiscountAmountCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - NamedType 3936256794" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Amount Specification</source>
+          <target state="translated">MwSt.-Betrag - Spezifikation</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - NamedType VAT_Amount_SpecificationCaptionLbl</note>
+        </trans-unit><trans-unit id="Report 1607237393 - ReportDataItem 1192395785 - Property 1806354803" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Blanket Sales Order</source>
+          <target state="translated">Verkaufsrahmenauftrag</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Verkaufsrahmenauftrag"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportDataItem Sales Header - Property RequestFilterHeading</note>
+        </trans-unit><trans-unit id="Report 1607237393 - ReportLabel 2663384385" size-unit="char" translate="yes" xml:space="preserve">
+          <source>€-Account</source>
+          <target state="translated">€-Konto</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "€ Konto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel BankAccount</note>
+        </trans-unit><trans-unit id="Report 1607237393 - ReportLabel 857707789" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Bank Code</source>
+          <target state="translated">BLZ</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "BLZ"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel BankCode</note>
+        </trans-unit><trans-unit id="Report 1607237393 - ReportLabel 2502495145" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. Package</source>
+          <target state="translated">Anzahl Koli</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Anzahl Koli"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel QtyOfMeasureCap</note>
+        </trans-unit><trans-unit id="Report 1607237393 - ReportLabel 4213704633" size-unit="char" translate="yes" xml:space="preserve">
+          <source>US$ Account</source>
+          <target state="translated">US$ Konto</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "US$ Konto"</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - ReportLabel USAccount</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 2653493796 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Options</source>
+          <target state="translated">Optionen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control Optionen - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 3255118903 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Archive Document</source>
+          <target state="translated">Beleg archivieren</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control ArchiveDocument - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 816368762 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Log Interaction</source>
+          <target state="translated">Aktivitäten protokollieren</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control LogInteraction - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 2578066365 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>No. of Copies</source>
+          <target state="translated">Anzahl Kopien</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control NoOfCopies - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 4225320787 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Assembly Components</source>
+          <target state="translated">Montagekomponenten anzeigen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control ShowAssemblyComponents - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 316520822 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Show Internal Information</source>
+          <target state="translated">Interne Informationen anzeigen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control ShowInternalInfo - Property Caption</note>
+        </trans-unit><trans-unit id="Report 1607237393 - Control 3001726087 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>With Header</source>
+          <target state="translated">Mit Briefkopf</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">Report Blanket Sales Order (INT) - Control WithHeader - Property Caption</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Action 2352671645 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Prints the sales contract with the attached Conditions of Sale and Delivery.</source>
+          <target state="translated">Druckt den Rahmenverkaufsauftrag mit den beigefügten Verkaufsbedingungen.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Action PrintSalesContract - Property ToolTip</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Action 2352671645 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Sales Contract</source>
+          <target state="translated">Rahmenverkaufsauftrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Action PrintSalesContract - Property Caption</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Control 3401837302 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Sales Contract</source>
+          <target state="translated">Rahmenverkaufsauftrag</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control SalesContract - Property Caption</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Control 1024982055 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies the agreed delivery place printed next to the delivery conditions.</source>
+          <target state="translated">Gibt den vereinbarten Lieferort an, der neben den Lieferbedingungen gedruckt wird.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractDeliveryPlace - Property ToolTip</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Control 1024982055 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Delivery Place</source>
+          <target state="translated">Lieferort</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractDeliveryPlace - Property Caption</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Control 923109491 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies additional agreements to print on this sales contract.</source>
+          <target state="translated">Gibt zusätzliche Vereinbarungen an, die auf diesem Rahmenverkaufsauftrag gedruckt werden.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractNotes - Property ToolTip</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Control 3442155803 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies the first date of the agreed delivery period.</source>
+          <target state="translated">Gibt das Anfangsdatum des vereinbarten Lieferzeitraums an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractPeriodFrom - Property ToolTip</note>
+        </trans-unit><trans-unit id="PageExtension 4168070272 - Control 2777796496 - Property 1295455071" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Page 2259427799">
+          <source>Specifies the last date of the agreed delivery period.</source>
+          <target state="translated">Gibt das Enddatum des vereinbarten Lieferzeitraums an.</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">PageExtension Sales Contract Card (INT) - Control ContractPeriodTo - Property ToolTip</note>
+        </trans-unit><trans-unit id="TableExtension 2327987280 - NamedType 843571893" size-unit="char" translate="yes" xml:space="preserve" al-object-target="TableExtension 2554161577">
+          <source>The delivery period end date must not be before its start date.</source>
+          <target state="translated">Das Enddatum des Lieferzeitraums darf nicht vor dem Anfangsdatum liegen.</target>
+          <note from="Developer" annotates="general" priority="2">DEU = "Das Enddatum des Lieferzeitraums darf nicht vor dem Anfangsdatum liegen."</note>
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - NamedType InvalidContractPeriodErr</note>
+        </trans-unit><trans-unit id="TableExtension 2327987280 - Field 2093731653 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Additional Agreements</source>
+          <target state="translated">Zusätzliche Vereinbarungen</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - Field Contract Notes (INT) - Property Caption</note>
+        </trans-unit><trans-unit id="TableExtension 2327987280 - Field 2495980477 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Delivery Period From</source>
+          <target state="translated">Lieferzeitraum von</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - Field Contract Period From (INT) - Property Caption</note>
+        </trans-unit><trans-unit id="TableExtension 2327987280 - Field 2350000914 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve" al-object-target="Table 1192395785">
+          <source>Delivery Period To</source>
+          <target state="translated">Lieferzeitraum bis</target>
+          <note from="Developer" annotates="general" priority="2" />
+          <note from="Xliff Generator" annotates="general" priority="3">TableExtension Sales Contract Header (INT) - Field Contract Period To (INT) - Property Caption</note>
         </trans-unit>
       </group>
     </body>
